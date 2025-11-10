@@ -1,0 +1,17 @@
+{
+  "name": "sphinxcorp/cacheing-library",
+  "description": "cacheing-library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Sphinxcorp\\CacheingLibrary\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Ashraful Islam Akash",
+      "email": "theakashsarkar7@gmail.com"
+    }
+  ],
+  "require": {}
+}
